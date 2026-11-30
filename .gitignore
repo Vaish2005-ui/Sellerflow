@@ -1,0 +1,38 @@
+# Environment files and secrets
+.env
+.env.*
+!.env.example
+frontend/.env
+frontend/.env.*
+!frontend/.env.example
+*.pem
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+.venv/
+venv/
+env/
+ENV/
+pip-wheel-metadata/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Local databases and generated backups
+*.db
+*.db-*
+*.sqlite
+*.sqlite3
+*.bak
+
+# Logs and temporary files
+*.log
+*.tmp
+
+# Platform/editor files
+.DS_Store
+Thumbs.db
+.vscode/
